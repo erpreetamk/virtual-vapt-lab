@@ -271,4 +271,7 @@ The techniques demonstrated in this repository should never be used against unau
 
 **Preetam Kumar**
 
-Aspiring SOC Analyst | Cybersecurity Enthusiast | VAPT & Security Operations Learner
+Aspiring SOC Analyst | Cybersecurity Enthusiast
+
+* **Email**: er.preetamk@gmail.com  
+* **LinkedIn**: [in/erpreetamk](https://www.linkedin.com/in/erpreetamk)
