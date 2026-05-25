@@ -36,11 +36,8 @@ The objective of this project is to gain practical experience in:
 
 ### Architecture Diagram
 
-> Add architecture diagram image here
-
-```markdown
 ![Architecture](Diagrams/architecture-diagram.png)
-```
+
 
 ---
 
@@ -59,9 +56,8 @@ The project follows a structured VAPT methodology:
 
 ### Workflow Diagram
 
-```markdown
 ![Workflow](Diagrams/workflow-diagram.png)
-```
+
 
 ---
 
@@ -103,6 +99,7 @@ The project follows a structured VAPT methodology:
 nmap -sV <target-ip>
 ```
 
+
 ### Objectives
 - Discover open ports
 - Identify running services
@@ -117,9 +114,8 @@ nmap -sV <target-ip>
 
 ### Screenshot
 
-```markdown
 ![Nmap Scan](Screenshots/nmap-scan.png)
-```
+
 
 ---
 
@@ -142,9 +138,8 @@ The vulnerabilities identified were analyzed using enumeration and vulnerability
 - Exploited using Metasploit Framework
 - Achieved remote shell access
 
-```markdown
 ![FTP Exploitation](Screenshots/ftp-exploitation.png)
-```
+
 
 ---
 
@@ -153,9 +148,8 @@ The vulnerabilities identified were analyzed using enumeration and vulnerability
 - Exploited vulnerable Samba service
 - Demonstrated remote command execution
 
-```markdown
 ![SMB Exploitation](Screenshots/smb-exploitation.png)
-```
+
 
 ---
 
@@ -164,9 +158,8 @@ The vulnerabilities identified were analyzed using enumeration and vulnerability
 - Demonstrated insecure authentication practices
 - Showed risks of weak/default credentials
 
-```markdown
 ![Telnet Access](Screenshots/telnet-access.png)
-```
+
 
 ---
 
@@ -193,9 +186,8 @@ Impact:
 - Authentication bypass
 - Unauthorized data access
 
-```markdown
 ![SQL Injection](Screenshots/sql-injection-dvwa.png)
-```
+
 
 ---
 
@@ -211,9 +203,8 @@ Impact:
 - Client-side script execution
 - Potential session hijacking
 
-```markdown
 ![XSS](Screenshots/xss-alert-popup.png)
-```
+
 
 ---
 
